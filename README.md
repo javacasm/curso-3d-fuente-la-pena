@@ -13,6 +13,8 @@ Peña** (Jaén), Departamento de Edificación y Obra Civil.
 - [Temario](temario/): módulos, sesiones y prácticas
 - [Materiales](materiales/): impresoras, escáneres, filamentos, resina
   y EPI del curso
+- [Modelos](modelos/): maquetas y piezas de edificación para imprimir,
+  con crédito a sus autores
 - [Referencias](referencias/): herramientas y documentación de los
   creadores citados en cada módulo
 
