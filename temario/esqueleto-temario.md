@@ -17,13 +17,7 @@ Docente: José Antonio Vacas Martínez · 24 participantes · 30 horas presencia
 | 6 | Martes 26 de enero de 2027 | 16:30–21:30 | 5 h |
 | 7 | Miércoles 27 de enero de 2027 | 16:30–20:30 | 4 h |
 
-Equipamiento del centro: escáner 3D de escritorio 3D Makerpro, escáner
-Creality CR-Scan Lizard, impresora FDM UltiMaker S6 (filamento de
-**2,85 mm**), impresoras Bambu Lab P1S con AMS e impresora de resina
-Creality HALOT-ONE-PLUS. Adquirido para el curso con el presupuesto de
-materiales de ~700 €: escáner Revopoint RANGE 3, estación de
-lavado/curado Elegoo Mercury Plus V3.0, filamentos y EPI (ver
-`materiales/`).
+Equipamiento: ver la lista completa en `materiales/`.
 
 > Nota de planificación: las impresiones largas se lanzan al principio de cada
 > sesión y se recogen en la siguiente; entre sesiones el docente revisa el

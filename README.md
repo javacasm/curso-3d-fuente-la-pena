@@ -8,25 +8,11 @@ Peña** (Jaén), Departamento de Edificación y Obra Civil.
 - **Fechas:** 12, 13, 14, 19, 20, 26 y 27 de enero de 2027
 - **Participantes:** 24
 
-## Equipamiento
-
-(Para más detalle ver [materiales](materiales/))
-
-
-- Impresora FDM UltiMaker S6 (filamento de 2,85 mm)
-- Impresoras Bambu Lab P1S con AMS
-- Impresora de resina Creality HALOT-ONE-PLUS
-- Estación de lavado y curado Elegoo Mercury Plus V3.0
-- Escáner Revopoint RANGE 3 (objetos de hasta 4 m, en color)
-- Escáner 3D de escritorio 3D Makerpro
-- Filamentos PLA y PETG Bambu Lab, PLA 2,85 mm y resina lavable al agua
-- EPI: guantes de nitrilo, gafas EN166 y mascarillas FFP2
-
 ## Contenido
 
 - [Temario](temario/): módulos, sesiones y prácticas
-- [Materiales](materiales/): equipamiento del centro y adquirido,
-  propuesta de compras, compras realizadas y relación de material
+- [Materiales](materiales/): impresoras, escáneres, filamentos, resina
+  y EPI del curso
 - [Referencias](referencias/): herramientas y documentación de los
   creadores citados en cada módulo
 
