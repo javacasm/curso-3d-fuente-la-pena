@@ -51,7 +51,7 @@ serie S; Creality, manual de la HALOT-ONE-PLUS.
 
 - Principios del escaneado: luz estructurada, triangulación láser y
   fotogrametría (SfM, *Structure from Motion*).
-- Escáner de escritorio 3D Makerpro: calibración, captura, fusión de
+- Escáner Creality CR-Scan Lizard: calibración, captura en plato giratorio y a mano con CR Studio 2, fusión de
   escaneados y exportación (STL/OBJ/PLY).
 - Fotogrametría con el móvil: captura fotográfica sistemática (solape,
   iluminación, fondo), procesado en la nube o en PC y escalado con
@@ -64,10 +64,10 @@ serie S; Creality, manual de la HALOT-ONE-PLUS.
   reducir polígonos, orientar y escalar.
 
 Práctica: escanear un elemento constructivo (pieza, moldura, herraje) con
-el Makerpro y con el móvil; comparar resultados y dejar la malla lista
+el CR-Scan Lizard y con el móvil; comparar resultados y dejar la malla lista
 para imprimir.
 
-Referencias: 3D Makerpro, documentación oficial; AliceVision/Meshroom;
+Referencias: Creality, manual del CR-Scan Lizard y CR Studio 2; AliceVision/Meshroom;
 COLMAP; MeshLab; Blender Foundation.
 
 ## Módulo 3. Modelado 3D para impresión (5 h) — Sesión 3

@@ -14,8 +14,8 @@
 
 ## Escáneres 3D
 
-- **3D Makerpro** — escáner de escritorio para objetos pequeños.
-- **Creality CR-Scan Lizard** — objetos de 15 mm a 1,5 m.
+- **Creality CR-Scan Lizard** — objetos de 15 mm a 1,5 m, en plato
+  giratorio o a mano. Software: CR Studio 2 (Creality).
 - **Revopoint RANGE 3** — objetos grandes de hasta 4 m, en color, WiFi 6.
   Requiere ordenador potente para el procesado: Intel i7 de 13.ª
   generación o AMD Ryzen 7 5800, 16 GB de RAM y NVIDIA RTX 3060 de 8 GB
@@ -46,6 +46,6 @@
 
 ## Créditos
 
-UltiMaker, Bambu Lab, Creality, Elegoo, Revopoint y 3D Makerpro son
+UltiMaker, Bambu Lab, Creality, Elegoo y Revopoint son
 marcas de sus respectivos fabricantes; la documentación oficial de cada
 equipo se cita en el temario.
