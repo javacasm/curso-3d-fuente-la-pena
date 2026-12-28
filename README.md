@@ -10,18 +10,15 @@ Peña** (Jaén), Departamento de Edificación y Obra Civil.
 
 ## Equipamiento
 
-Del centro:
+(Para más detalle ver [materiales](materiales/))
 
-- Escáner 3D de escritorio 3D Makerpro
-- Escáner Creality CR-Scan Lizard
+
 - Impresora FDM UltiMaker S6 (filamento de 2,85 mm)
 - Impresoras Bambu Lab P1S con AMS
 - Impresora de resina Creality HALOT-ONE-PLUS
-
-Adquirido para el curso (ver [materiales](materiales/)):
-
-- Escáner Revopoint RANGE 3 (objetos de hasta 4 m, en color)
 - Estación de lavado y curado Elegoo Mercury Plus V3.0
+- Escáner Revopoint RANGE 3 (objetos de hasta 4 m, en color)
+- Escáner 3D de escritorio 3D Makerpro
 - Filamentos PLA y PETG Bambu Lab, PLA 2,85 mm y resina lavable al agua
 - EPI: guantes de nitrilo, gafas EN166 y mascarillas FFP2
 
