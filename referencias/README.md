@@ -1,5 +1,8 @@
 # Referencias y créditos
 
+- [Documentación oficial de los componentes](documentacion-oficial.md):
+  manuales y guías de cada fabricante o proyecto.
+
 Herramientas y proyectos citados en el temario, con crédito a sus
 creadores:
 
