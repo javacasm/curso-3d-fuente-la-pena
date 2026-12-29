@@ -62,6 +62,8 @@ tóxica al tacto.
    módulo 7; la resina sobrante se filtra y se guarda, y el agua de
    lavado se deja curando al sol o con UV.
 
+Tutorial completo: [Impresión con resina](./06-resina-tutorial.md)
+
 ## Evaluación
 
 Pieza de resina lavada y curada por grupo, sin incidentes de seguridad.
